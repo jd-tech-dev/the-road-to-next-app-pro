@@ -1,49 +1,19 @@
-# The Road to Next (PRO)
+# PRs for The Road to Next (PRO)
+  
++ **You indicator in membership list**  
+A visual indicator to help users identify themselves in the membership list. The feature displays "(you)" next to the current user's name and includes a tooltip for better UX. This makes it easier for users to identify their own entry in the organization's member list, improving the overall user experience of the membership feature. [#1](https://github.com/rwieruch/the-road-to-next-app-pro/pull/8)
 
-The finished application that you get after completing the first journey of The Road to Next. Here you can already download it as a starter kit and start your own journey.
++ **OTP email verification form**    
+ShadCN's One-Time Password input component to improve email verification code input by providing a more structured and user-friendly interface for entering verification codes. [#2](https://github.com/rwieruch/the-road-to-next-app-pro/pull/9)
 
-## Installation
++ **Password strength meter**    
+A password strength meter implementation that provides visual feedback on password strength using a progress bar and text message as strength indicators. Security Feature: Submission is automatically disabled when a password is considered weak, preventing accidental use of insecure passwords. [#3](https://github.com/rwieruch/the-road-to-next-app-pro/pull/10)
 
-1. Clone the repository
-2. Add your own `.env` file with the following content [0] coming from [Supabase](https://supabase.com/) [1]
-3. Run `npm install` to install the dependencies (maybe you have to append the `--force` flag)
-4. Run the database migration `npx prisma db push` to create the DB tables
++ **Attachments single foreign key check**    
+Runtime foreign key validation for attachments. [#4](https://github.com/rwieruch/the-road-to-next-app-pro/pull/11)
 
-[0]
++ **Active organization status footer**    
+A footer bar component that in its right corner displays the user's active organization status. This being the name of user's current active organization, for a user with one or showing "Not Selected" for a user without one. Footer bar also includes a navigation button with a tooltip for better UX, making it easier for users to identify and switch/pick their active organization. [#5](https://github.com/rwieruch/the-road-to-next-app-pro/pull/12)
 
-```sh
-// .env
-DATABASE_URL="postgres://postgres.[project]:[password]@aws-0-[aws-region].pooler.supabase.com:6543/postgres?pgbouncer=true"
-
-DIRECT_URL="postgres://postgres.[project]:[password]@aws-0-[aws-region].pooler.supabase.com:5432/postgres"
-```
-
-[1]
-
-![Screenshot 2024-11-20 at 14 48 38](https://github.com/user-attachments/assets/3be82183-fb18-4845-a044-82c2c02787d8)
-
-## Usage
-
-```sh
-npm run prisma-seed
-```
-
-```sh
-npm run dev
-```
-
-```sh
-npx prisma studio
-```
-
-```sh
-npm run email
-```
-
-```sh
-npx inngest-cli@latest dev
-```
-
-```sh
-stripe listen --forward-to localhost:3000/api/stripe
-```
++ **Comment's ticket references validation**    
+Runtime comment's ticket references validation. [#6](https://github.com/rwieruch/the-road-to-next-app-pro/pull/13)
